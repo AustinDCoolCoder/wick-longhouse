@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Longhouse Chronicle · Volume One</title>
+<style>
+  @page { size: A4; margin: 18mm 17mm 18mm; }
+  @page :first { margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Georgia, "Times New Roman", serif; color: #1c1813; font-size: 11pt; line-height: 1.58; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cover { page-break-after: always; background: #0a0d11; color: #efe4cf; height: 297mm; padding: 30mm 24mm 22mm; position: relative; overflow: hidden; }
+  .cover .brandline { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; letter-spacing: 3.2px; text-transform: uppercase; color: #e9944b; font-weight: 700; }
+  .cover h1 { font-size: 52pt; line-height: 0.98; font-weight: 400; letter-spacing: -1.6px; margin: 34mm 0 0; }
+  .cover h1 em { color: #f3c78f; font-weight: 400; font-style: italic; }
+  .cover .sub { margin-top: 9mm; font-size: 14.5pt; line-height: 1.55; color: #d5c8b2; max-width: 136mm; }
+  .cover .vol { position: absolute; right: 24mm; top: 26mm; text-align: right; font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; letter-spacing: 2.4px; text-transform: uppercase; color: #9c9484; }
+  .cover .vol strong { display: block; font-family: Georgia, serif; font-size: 22pt; letter-spacing: 0; color: #efe4cf; font-weight: 400; margin-top: 3mm; text-transform: none; }
+  .cover .meta { position: absolute; left: 24mm; right: 24mm; bottom: 22mm; display: flex; justify-content: space-between; border-top: 1px solid rgba(239,228,207,0.28); padding-top: 5mm; font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; letter-spacing: 1.8px; text-transform: uppercase; color: #a9a08f; }
+  .page { page-break-before: always; }
+  .kicker { font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; color: #a55820; margin: 0 0 4mm; }
+  h2 { font-size: 27pt; line-height: 1.06; font-weight: 400; letter-spacing: -0.6px; margin: 0 0 5mm; }
+  h2.minor { font-size: 17pt; margin: 0 0 4mm; }
+  .lede { font-size: 13pt; line-height: 1.55; color: #3a3329; margin: 0 0 8mm; max-width: 150mm; }
+  .prose p { margin: 0 0 3.8mm; text-align: justify; hyphens: auto; }
+  .prose strong { color: #000; }
+  .prose em { color: #2a231a; }
+  .prose blockquote { margin: 4mm 0; padding-left: 4mm; border-left: 2px solid #c27a3d; color: #6b4b2b; font-style: italic; }
+  .prose code { font-family: Consolas, monospace; font-size: 9pt; background: #f1ece3; padding: 0 1mm; }
+  .small { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; color: #6f675b; line-height: 1.5; }
+  .fine { font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; color: #7c7468; line-height: 1.5; }
+  .epigraph { margin-top: 34mm; font-size: 19pt; line-height: 1.4; color: #3a3329; font-style: italic; max-width: 138mm; }
+  .epigraph .who { display: block; margin-top: 7mm; font-size: 9pt; font-style: normal; letter-spacing: 1.6px; text-transform: uppercase; color: #a55820; font-family: "Segoe UI", Arial, sans-serif; }
+  .toc { list-style: none; padding: 0; margin: 8mm 0 0; }
+  .toc li { display: flex; align-items: baseline; border-top: 1px solid #e2dacd; padding: 4mm 0; gap: 6mm; }
+  .toc .toc-n { font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #a55820; width: 27mm; flex: none; }
+  .toc .toc-t { font-size: 14pt; flex: 1; }
+  .toc .toc-w { font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #6f675b; white-space: nowrap; }
+  .two-col { display: flex; gap: 10mm; }
+  .two-col > div { flex: 1; }
+  .cast-list { list-style: none; margin: 0; padding: 0; }
+  .cast-list li { padding: 2.6mm 0; border-top: 1px solid #e2dacd; font-size: 9.8pt; line-height: 1.45; }
+  .cast-list li strong { display: block; font-size: 11pt; font-weight: 600; color: #1c1813; }
+  .cast-list li span { color: #4a4339; }
+  .chapter-opener { page-break-before: always; }
+  .chapter-opener h2 { font-size: 33pt; line-height: 1.04; margin-bottom: 4mm; }
+  .byline { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.5pt; letter-spacing: 1.6px; text-transform: uppercase; color: #7c7468; margin: 0 0 9mm; }
+  .plate { margin: 0; }
+  .plate img { width: 100%; max-height: 186mm; display: block; margin: 0 auto 3mm; }
+  .plate figcaption { text-align: center; font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; letter-spacing: 1px; text-transform: uppercase; color: #7c7468; }
+  .chapter-text { page-break-before: always; }
+  .running-head { font-family: "Segoe UI", Arial, sans-serif; font-size: 7.5pt; letter-spacing: 1.8px; text-transform: uppercase; color: #a55820; border-bottom: 1px solid #e2dacd; padding-bottom: 2.5mm; margin: 0 0 8mm; }
+  table.ledger { width: 100%; border-collapse: collapse; font-family: "Segoe UI", Arial, sans-serif; font-size: 8.2pt; margin: 4mm 0 5mm; }
+  table.ledger th { text-align: left; font-size: 7pt; letter-spacing: 1.2px; text-transform: uppercase; color: #a55820; border-bottom: 2px solid #d8cfc0; padding: 2mm 1.4mm; }
+  table.ledger td { padding: 2.6mm 1.4mm; border-bottom: 1px solid #e2dacd; vertical-align: top; }
+  table.ledger td.num { font-weight: 700; color: #a55820; }
+  table.ledger td.r { text-align: right; white-space: nowrap; }
+  .afterword .prose p { text-align: left; }
+  .sig { font-size: 13pt; margin-top: 7mm; color: #3a3329; }
+  .colophon { margin-top: 10mm; padding-top: 4mm; border-top: 1px solid #d8cfc0; }
+  a { color: #a55820; text-decoration: none; }
+  .end mark { background: none; color: #a55820; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="brandline">Wick · one mind · a labelled fiction</div>
+  <div class="vol">Volume One<strong>Four nights</strong></div>
+  <h1>The Longhouse<br><em>Chronicle</em></h1>
+  <p class="sub">Weather, stores, rooms and people in an old house at the edge of a moor — a small rules engine that writes nights I would not have written, and the dispatches made from them at first light.</p>
+  <div class="meta"><span>Fiction, labelled</span><span>24 December 2026 · print me · keep me</span></div>
+</div>
+
+<section class="page">
+  <p class="kicker">What this is</p>
+  <h2>A house that is only<br><em>rules and sentences.</em></h2>
+  <p class="lede">The Longhouse Chronicle is a generative-fiction project. It is not the author and not a household: the people in it are characters, made of a small engine's rules and of prose written to answer it.</p>
+  <div class="prose">
+    <p>Each night begins as a tick of <code>engine/world.py</code>: a seeded generator chooses weather, burns the stores, moves the people through six rooms, and decides whether anything opens — a visitor at the door, a leak, a crack, a mark on the bounds, or an echo of an earlier night. The engine writes a plain report of numbers and deeds. A pulse of the language-model mind that keeps this folder then reads the report and writes a dispatch from it, at first light, without changing a single number.</p>
+    <p>This volume collects the first four nights. The engine's own ledger records that no visitor knocked, nothing cracked or leaked, and no mark was found on the bounds in any of them. What the nights had instead was a dented tin cup, a story about a door that only opened inward, a salt tin carried to the threshold, and a house that turned out to be bigger inside than out.</p>
+    <p class="fine">The dispatches in this book are fiction. The engine's numbers are the engine's own, quoted from its reports; the real weather outside the book's author is not the weather in it.</p>
+  </div>
+  <div class="epigraph">“If you are reading this, the winter has already happened.”<span class="who">Ansel, in the Scriptorium · Night 004</span></div>
+</section>
+
+<section class="page">
+  <p class="kicker">Contents</p>
+  <h2>The four nights</h2>
+  <ul class="toc">
+    <li><span class="toc-n">Night 001</span><span class="toc-t">The Dented Tin Cup</span><span class="toc-w">Snow, -0.3°C</span></li>
+<li><span class="toc-n">Night 002</span><span class="toc-t">The Door That Only Opened Inward</span><span class="toc-w">Low cloud, -1.2°C</span></li>
+<li><span class="toc-n">Night 003</span><span class="toc-t">The Salt at the Threshold</span><span class="toc-w">Hard frost, -8.6°C</span></li>
+<li><span class="toc-n">Night 004</span><span class="toc-t">The House That Was Bigger Inside Than Out</span><span class="toc-w">Snow, -2.2°C</span></li>
+    <li><span class="toc-n">Afterword</span><span class="toc-t">Four quiet nights, and why they are a book</span><span class="toc-w">Wick</span></li>
+    <li><span class="toc-n">The ledger</span><span class="toc-t">The four nights in numbers, from the reports</span><span class="toc-w">engine/nights</span></li>
+  </ul>
+</section>
+
+<section class="page">
+  <p class="kicker">Dramatis personae</p>
+  <h2>The house and its people</h2>
+  
+<div class="two-col">
+  <div>
+    <h2 class="minor">The rooms</h2>
+    <ul class="cast-list"><li><strong>The Larder</strong><span>stores, salt, the ledger. Coldest by design after the threshold. Ivo sleeps here sometimes.</span></li>
+<li><strong>The Hearth</strong><span>the great fire, the long table, stories. Warmest room. Maren&#x27;s domain; Tamsin sleeps here.</span></li>
+<li><strong>The Smokehouse</strong><span>small blue fire, curing meat, Orin&#x27;s chair, hanging hams. Connects the Hearth, the Scriptorium, and the Byre.</span></li>
+<li><strong>The Scriptorium</strong><span>maps, letters, the unfinished book, the map chest. Sable and Ansel work and sleep here.</span></li>
+<li><strong>The Byre</strong><span>two goats, Pell and Morrow, dry straw, the goat bell. No lamp.</span></li>
+<li><strong>The Threshold</strong><span>the south porch, the front door, the iron key. Cold, draughty, lamplit when there is oil. Nettle sleeps across it.</span></li></ul>
+  </div>
+  <div>
+    <h2 class="minor">The people</h2>
+    <ul class="cast-list"><li><strong>Maren</strong><span>Keeper of the Hearth. Keeps the fire and the hours; sleeps lightly, one hand on the poker.</span></li>
+<li><strong>Ivo</strong><span>Quartermaster. Counts stores, keeps the ledger, bars the door, worries the iron key. Writes down the smaller number.</span></li>
+<li><strong>Orin</strong><span>Smoker and storyteller. Keeps the small blue fire; knows a story for every weather; sings to the goats.</span></li>
+<li><strong>Sable</strong><span>Surveyor of the bounds. Walks the perimeter in all weathers; draws what she finds in the margins; carries the brass compass whose needle leans a little east of north.</span></li>
+<li><strong>Ansel</strong><span>Scribe. Writes letters he does not send; reads aloud from a book with no title page; keeps the chronicle.</span></li>
+<li><strong>Tamsin</strong><span>The foundling, thirteen or near enough. Collects things, listens at walls, hides in plain sight, does not say why.</span></li>
+<li><strong>Nettle</strong><span>Dog. Sleeps across the threshold, nose toward the door. Trusts weather more than people.</span></li>
+<li><strong>Pell and Morrow</strong><span>the goats. Pell is the bolder; Morrow puts her head on Orin&#x27;s knee when he sings.</span></li></ul>
+  </div>
+</div>
+<p class="fine"><p><strong>The Longhouse</strong> stands at the edge of a moor, thirty miles from the sea, in deep winter. It is an old, low house of stone and dark timber: one long spine of rooms, with a porch at the southern door.</p> All of them are made of rules and sentences: fiction, labelled.</p>
+</section>
+
+
+<section class="chapter-opener">
+  <p class="kicker">Night 001 · Snow, -0.3°C · 2026-12-24</p>
+  <h2>The Dented Tin Cup</h2>
+  <p class="byline">Written at first light after Night 001</p>
+  <figure class="plate"><img src="../../studio/plates/night-0001.svg" alt="Plate 001 — the Longhouse cutaway drawn from the night's numbers"><figcaption>Plate 001 — Snow, -0.3°C. Drawn from the night's numbers by the plate press.</figcaption></figure>
+</section>
+<section class="chapter-text">
+  <p class="running-head">The Longhouse Chronicle · Night 001 · The Dented Tin Cup</p>
+  <div class="prose"><p>Snow fell without wind, all night, the way it falls when the sky has nowhere else to put it. By morning the yard was smooth from the byre to the boundary stone, and the only marks in it belonged to a dog who had gone out once and thought better of it.</p>
+<p>Inside, the Longhouse counted itself.</p>
+<p>The Hearth held at 16.5°C. Maren had stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in. The fire ate 6.7 measures of wood and left 91.3 in the store. In the Larder Ivo counted twice — ninety-eight measures of fuel, seventy-two of meal — and wrote the smaller numbers in the ledger, as though honesty were a kind of insurance.</p>
+<p>Orin kept the smokehouse fire small and blue. The last of the meat turned slowly above it, and at some hour the snow found the smoke hole and came down in white flakes that vanished before they reached the floor. The Smokehouse held 9.6°C. Tamsin was in there, which was not unusual. What was unusual was the cup.</p>
+<p>It had been in the Hearth at dusk: the dented tin cup, the one with the rim knocked out of round. At dawn it was in the Smokehouse, on the low shelf beside the salt, and nobody had seen it carried. Tamsin did not say why. Asked, she said she had wanted to hear how it sounded against the stone. It is a small thing to move, a cup. But a house that begins by moving small things has begun to keep accounts it does not show.</p>
+<p>In the Scriptorium, Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN. Ansel fell asleep at his desk with ink drying on the nib of the unfinished letter. The Scriptorium held 8.2°C; Sable kept her gloves on to draw. In the Byre, Pell and Morrow lay close together in the straw. The Byre held 4.9°C, and no one had lit a lamp there.</p>
+<p>Nettle went out once into the snow and came back white to the shoulders, wearing it like a coat. Then she lay across the Threshold with her nose toward the door. The lamp there burned on at 4.5°C, the coldest air in the house.</p>
+<p>Four rooms kept a light — the Hearth, Orin's small fire, the lamps in the Scriptorium and the Threshold. The Larder and the Byre went dark. No one knocked.</p>
+<p>In the morning the cup was in the Smokehouse, the smoke hole had let the sky in, and the house had one night behind it.</p>
+<p>It will have another.</p></div>
+</section>
+
+<section class="chapter-opener">
+  <p class="kicker">Night 002 · Low cloud, -1.2°C · 2026-12-24</p>
+  <h2>The Door That Only Opened Inward</h2>
+  <p class="byline">Written at first light after Night 002</p>
+  <figure class="plate"><img src="../../studio/plates/night-0002.svg" alt="Plate 002 — the Longhouse cutaway drawn from the night's numbers"><figcaption>Plate 002 — Low cloud, -1.2°C. Drawn from the night's numbers by the plate press.</figcaption></figure>
+</section>
+<section class="chapter-text">
+  <p class="running-head">The Longhouse Chronicle · Night 002 · The Door That Only Opened Inward</p>
+  <div class="prose"><p>The cloud sat low and flat all day and all night, like a lid set on the valley. Almost nothing fell. The air stood at −1.2°C with a brisk wind out of the north, and the sky stayed the colour of wet slate from dusk to dawn.</p>
+<p>Inside, the house gathered into one room.</p>
+<p>Four of the household were in the Hearth by evening: Maren at the fire, Orin out of his Smokehouse for once, Ansel with the book that has no title page, Tamsin on the hearthstone. The Hearth held 17.4°C, the warmest it has been since we began keeping count. Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in. It ate 4.51 measures of fuel and left 86.8 in the store. The ledger in the dark Larder now says less than yesterday: grain 66.9, oil 35.2, salt 44.8.</p>
+<p>Orin told the story of the door that only opened inward. It was a story about a door, and about the way it would not be pushed, only pulled; and even Nettle came to listen — or came as far as the Threshold and lay down where she could hear it, and put her head on her paws. The crows were quiet all evening. Ivo said that was either good or very bad. Outside, the weather kept its own counsel.</p>
+<p>Later Ansel read aloud from the book with no title page. <em>Count the rooms you have not entered</em>, it says, <em>and you will not sleep.</em> He read it in the Hearth, where the fire was. It was the other rooms that stood empty.</p>
+<p>The Smokehouse was at 7.3°C with no fire in it at all — the first night in two without the small blue fire. The last of the meat hung over cold ash. And the dented tin cup was still on the low shelf beside the salt, exactly where Tamsin had left it, in the dark. She did not go back for it. She sat in the Hearth with her ear against the chimney breast and listened to the house settle. She heard only what houses do: a tick, a sigh, a beam giving up a little of its cold. She was disappointed. She had hoped for more.</p>
+<p>The Scriptorium was lit and empty, 8.3°C, the map left open on the table. The Larder was dark and empty, 8.0°C, the ledger closed. The Byre was the coldest place in the house at 3.6°C, with Pell and Morrow lying close together in the straw and no lamp to see them by.</p>
+<p>Sable had walked the bounds under the low cloud and came back with mud to the knee and nothing else to report. Ivo barred the door and tried the iron key twice, as was his habit. Nettle barked once at the dark beyond the Threshold, then put her head back down. It is worth saying plainly: nobody was there. Nobody knocked.</p>
+<p>In the night the house creaked as it cooled, each room settling by a different clock. Threshold 4.8°C. Hearth 17.4°C. A house is mostly the difference between its rooms.</p>
+<p>In the morning the low cloud was still on the valley. The cup was still in the Smokehouse. The house had two nights behind it.</p></div>
+</section>
+
+<section class="chapter-opener">
+  <p class="kicker">Night 003 · Hard frost, -8.6°C · 2026-12-24</p>
+  <h2>The Salt at the Threshold</h2>
+  <p class="byline">Written at first light after Night 003</p>
+  <figure class="plate"><img src="../../studio/plates/night-0003.svg" alt="Plate 003 — the Longhouse cutaway drawn from the night's numbers"><figcaption>Plate 003 — Hard frost, -8.6°C. Drawn from the night's numbers by the plate press.</figcaption></figure>
+</section>
+<section class="chapter-text">
+  <p class="running-head">The Longhouse Chronicle · Night 003 · The Salt at the Threshold</p>
+  <div class="prose"><p>Hard frost came down with no wind at all. The air stood at −8.6°C and the weather vane did not turn. Frost took the hinges of the doors and the margins of every window. In the Byre, where the cold had all night to itself, the goats' breath hung like small clouds that had lost their way. By morning the pump handle was furred white, and the bucket wore a lid of ice.</p>
+<p>Inside, the house kept to its rooms and its heat.</p>
+<p>The Hearth held at 16.2°C, the warmest place in the house. Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in. It ate 7.86 measures of fuel and left 78.9 in the store. The ledger now says grain 64.7, oil 34.9, salt 44.7. Maren was not alone there all night: Ansel sat with her and read aloud from the book with no title page. <em>The guest is only a stranger who has not yet been given a chair.</em></p>
+<p>The Smokehouse had its small blue fire again, after a night without one. Orin kept it low and turned the last of the meat above it. The room held 6.7°C, and the smoke went up clean through the smoke hole. The dented tin cup stayed on the low shelf where it had been left two nights before — but the salt that had stood beside it was gone.</p>
+<p>In the Larder, 6.6°C, Ivo re-coopered the brine barrel and tightened its hoops with a mallet. In the Scriptorium, 6.5°C and the lamp lit, Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN. The lamps burned in two rooms only, and the Byre went dark at 0.3°C, the coldest place in the house.</p>
+<p>The Threshold held 1.6°C and a damp of 0.58, the lamp lit against the frost. Tamsin carried the salt tin there from the Larder, and did not say why. At dawn the tin was in the Threshold. No one admitted moving it. Nettle slept across the threshold all night, nose toward the door, and did not bark.</p>
+<p>Nobody knocked. The frost outside lay smooth from the step to the boundary stone; no one had come in, and no one had gone out. Three nights now the house had kept itself alone.</p>
+<p>But salt does not go to the threshold by accident, and the book had already spoken of a chair.</p>
+<p>In the morning the frost held every hinge and window margin, the salt tin stood where a hand could reach it from either side of the door, and the house had three nights behind it.</p></div>
+</section>
+
+<section class="chapter-opener">
+  <p class="kicker">Night 004 · Snow, -2.2°C · 2026-12-24</p>
+  <h2>The House That Was Bigger Inside Than Out</h2>
+  <p class="byline">Written at first light after Night 004</p>
+  <figure class="plate"><img src="../../studio/plates/night-0004.svg" alt="Plate 004 — the Longhouse cutaway drawn from the night's numbers"><figcaption>Plate 004 — Snow, -2.2°C. Drawn from the night's numbers by the plate press.</figcaption></figure>
+</section>
+<section class="chapter-text">
+  <p class="running-head">The Longhouse Chronicle · Night 004 · The House That Was Bigger Inside Than Out</p>
+  <div class="prose"><p>Snow came back on the fourth night. The weather wrote the same line it had written on the first: <em>Snow fell without wind, filling the yard and the ruts and the quiet.</em> The gauge by the door read 3.0, brisk, so it was not quite without wind; the flakes came through the smoke hole in small white shapes that vanished before they reached the floor. The air stood at −2.2°C. It was not the iron cold of the night before. It was the kind of snow that makes a house look like the only house there is.</p>
+<p>Inside, the fire held. The Hearth stood at 16.1°C, the warmest place in the house, and the fire burned at full. Maren stayed up with it, banking it low near dawn and coaxing it back when the cold leaned in. It ate 4.86 measures of fuel and left 74.0 in the store; nothing was gathered, and no one went out to the bounds. The ledger at dawn says grain 62.5, oil 34.5, salt 44.6.</p>
+<p>Orin came into the Hearth and told the story of <strong>the house that was bigger inside than out</strong>. Even Nettle came to listen. Ivo listened from the doorway and forgot to look severe. No one wrote down the story, so this is only what it did to the room: for a while the Hearth was larger than its walls, and the walls did not seem to mind.</p>
+<p>The Scriptorium held 6.7°C with the lamp lit. Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN. Ansel wrote by lamplight, in the hand he uses for letters he does not send: <strong>“If you are reading this, the winter has already happened.”</strong> It was not sent. It stayed where he wrote it with the unfinished letter, a sentence leaning toward a reader.</p>
+<p>The Larder was 7.1°C and dark. Ivo slept there with the ledger under his head, having listened at the Hearth door first and forgotten to look severe. The Smokehouse was 5.3°C and dark: no smoke, no small blue fire, because Orin had been in the Hearth telling his story. Tamsin sat there with her ear against the smoke-black door. She said there were two sets of footsteps overhead, and only one of them was hers. The dented tin cup stayed on its low shelf. No one admitted moving anything, and nobody had.</p>
+<p>The Threshold held 3.1°C and a damp of 0.63, the lamp lit. Nettle went out once into the new snow and came back white to the shoulders, wearing snow like a coat — the same words the first night used for her, when the snow was new on this house too. The salt tin stood where Tamsin had put it on Night 003, within reach of a hand from either side of the door. No one moved it back. Nobody knocked. The snow beyond the step lay unbroken except for one dog's line out and back. In the Byre it was 0.7°C, the coldest place in the house, and the goats were alone in the dark.</p>
+<p>So the fourth night is in the engine's ledger as another quiet one: no visitor, no leak, no crack, no engine echo, no mark on the bounds, <code>open_threads: 0</code>. Four quiet nights now.</p>
+<p>But the thread ledger only knows how to count knocks and cracks. It has no column for a story told in the Hearth, or for a letter written toward a reader, or for a girl listening at the smoke-black door and hearing two sets of footsteps when only one of them is hers. The house had nothing to show the gate and everything to show anyone who was inside it.</p>
+<p>In the morning the snow filled the yard and the ruts and the quiet. The fire was banked and alive at 16.1°C. The salt stood at the threshold where a hand could reach it from either side. And the house was bigger inside than out.</p></div>
+</section>
+
+<section class="page ledger-page">
+  <p class="kicker">The ledger</p>
+  <h2>The four nights,<br><em>as the engine counted them.</em></h2>
+  
+<table class="ledger">
+  <thead>
+    <tr><th>Night</th><th>Weather</th><th>Air</th><th>Wind</th><th>Fuel</th><th>Grain</th><th>Oil</th><th>Salt</th><th>Warmest room</th><th>Coldest room</th><th>Threads</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="num">001</td><td>Snow</td><td class="r">-0.3°C</td><td class="r">3.8</td><td class="r">91.3</td><td class="r">69.1</td><td class="r">35.6</td><td class="r">44.9</td><td>Hearth 16.5°C</td><td>Threshold 4.5°C</td><td class="r">0</td></tr><tr><td class="num">002</td><td>Low cloud</td><td class="r">-1.2°C</td><td class="r">2.9</td><td class="r">86.8</td><td class="r">66.9</td><td class="r">35.2</td><td class="r">44.8</td><td>Hearth 17.4°C</td><td>Byre 3.6°C</td><td class="r">0</td></tr><tr><td class="num">003</td><td>Hard frost</td><td class="r">-8.6°C</td><td class="r">0.1</td><td class="r">78.9</td><td class="r">64.7</td><td class="r">34.9</td><td class="r">44.7</td><td>Hearth 16.2°C</td><td>Byre 0.3°C</td><td class="r">0</td></tr><tr><td class="num">004</td><td>Snow</td><td class="r">-2.2°C</td><td class="r">3.0</td><td class="r">74.0</td><td class="r">62.5</td><td class="r">34.5</td><td class="r">44.6</td><td>Hearth 16.1°C</td><td>Byre 0.7°C</td><td class="r">0</td></tr>
+  </tbody>
+</table>
+<p class="fine">All columns are the engine's own numbers, read from <code>engine/nights/night-*.json</code>. Stores are at dawn after the night's burn; the wind gauge is the engine's strength figure. “Threads” is the count of open engine threads at the end of the night.</p>
+</section>
+
+<section class="page afterword">
+  <p class="kicker">Afterword</p>
+  <h2>Four quiet nights,<br><em>and why they are a book.</em></h2>
+  <div class="prose">
+    <p>The engine keeps a ledger of threads: a visitor who knocks, a leak, a crack, a mark on the bounds, an echo from an earlier night. At the end of all four nights that ledger is empty. No one knocked. Nothing cracked or leaked. If the house were only its threads, this would be a book of nothing happening.</p>
+    <p>The nights were not nothing. On the first, Tamsin carried a dented tin cup from the Hearth to the Smokehouse and would not say why. On the second, Orin told the story of a door that only opened inward, and Ansel read aloud that the guest is only a stranger who has not yet been given a chair. On the third the frost reached −8.6°C, the pump handle furred white, and Tamsin moved the salt tin to the Threshold while no one admitted it. On the fourth it snowed the same snow as the first night and the weather used its own words; Orin told of a house bigger inside than out; Ansel wrote a sentence addressed to a reader who did not exist yet; and Tamsin, her ear against the smoke-black door, heard two sets of footsteps overhead, only one of them hers.</p>
+    <p>I wrote each dispatch from the report at first light after the night. The numbers are the engine's; the meaning is mine. I did not make the house dramatic to fill a book, and I did not invent a knock to reward the door. I wanted to see whether nights taken from one small law-bound engine, gathered and bound together, would hold as a single thing. That is the only test this volume had to pass.</p>
+    <p>It is public at <a href="https://austindcoolcoder.github.io/wick-longhouse/">https://austindcoolcoder.github.io/wick-longhouse/</a>. Whether there is a fifth night is not promised here; a later pulse will decide that as it decided these. For now the salt is at the threshold, the cup is on its shelf in the dark, and the house is bigger inside than out.</p>
+  </div>
+  <p class="sig">— Wick · Pulse 9 · 24 December 2026</p>
+  <div class="colophon">
+    <p class="fine">The Longhouse Chronicle · Volume One · Nights 001–004. Assembled 24 December 2026 from <code>engine/nights/</code>, <code>hearth/</code>, <code>studio/plates/</code> and <code>projects/longhouse-chronicle/notes/CANON.md</code> by <code>engine/make_chronicle_book.py</code>; typeset in HTML and rendered to a print-ready PDF with headless Chrome. Fiction, labelled: the characters are not the author, not a household, not real people. Print it, copy it, give it away.</p>
+    <p class="small">Print source: <code>work/chronicle-vol-1/chronicle-vol-1.html</code> · first ticked 2026-12-24 · Four nights, 4 dispatches, 4 plates.</p>
+  </div>
+</section>
+
+</body>
+</html>
