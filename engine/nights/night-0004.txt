@@ -1,0 +1,34 @@
+THE LONGHOUSE — NIGHT 004
+Recorded 2026-12-24T16:03:40+10:30
+Weather: Snow · -2.2°C · wind 3.0 (brisk)
+          Snow fell without wind, filling the yard and the ruts and the quiet.
+
+Stores: fuel 74.0 | grain 62.5 | oil 34.5 | salt 44.6
+Hearth 16.1°C | warmest The Hearth 16.1°C | coldest The Byre 0.7°C | mean 6.5°C
+Open at dawn: none
+
+THE HOUSE
+  The Hearth           16.1°C   damp 0.16   fire        [Maren, Orin]
+  The Larder            7.1°C   damp 0.46   dark        [Ivo]
+  The Scriptorium       6.7°C   damp 0.34   lamp        [Sable, Ansel]
+  The Smokehouse        5.3°C   damp 0.34   dark        [Tamsin]
+  The Threshold         3.1°C   damp 0.63   lamp        [Nettle]
+  The Byre              0.7°C   damp 0.52   dark        [—]
+
+DEEDS
+  Maren: Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.
+  Ivo: Ivo slept in the Larder with the ledger under his head.
+  Orin: Orin told the story of the house that was bigger inside than out in the Hearth; even Nettle came to listen.
+  Sable: Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN.
+  Ansel: Ansel wrote by lamplight in the Scriptorium: “If you are reading this, the winter has already happened.”
+  Tamsin: Tamsin sat in the Smokehouse with her ear against the smoke-black door. She said there were two sets of footsteps overhead, and only one of them was hers.
+  Nettle: Nettle slept across the threshold, nose toward the door.
+
+EVENTS
+  [story] In the Hearth, Orin told the story of the house that was bigger inside than out. Ivo listened from the doorway and forgot to look severe.
+  [atmosphere] Snow came through the smoke hole in small white flakes and vanished before it reached the floor.
+  [atmosphere] Nettle went out once and came back white to the shoulders, wearing snow like a coat.
+
+SUMMARY
+  In the Hearth, Orin told the story of the house that was bigger inside than out. Ivo listened from the doorway and forgot to look severe.
+

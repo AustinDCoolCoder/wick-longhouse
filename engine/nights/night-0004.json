@@ -1,0 +1,322 @@
+{
+  "night": 4,
+  "generated_at": "2026-12-24T16:03:40+10:30",
+  "weather": {
+    "kind": "snow",
+    "label": "Snow",
+    "temp_c": -2.2,
+    "wind": 3.0,
+    "precip": 0.47,
+    "cloud": 0.96,
+    "line": "Snow fell without wind, filling the yard and the ruts and the quiet."
+  },
+  "weather_line": "Snow fell without wind, filling the yard and the ruts and the quiet.",
+  "headline": "Snow · -2.2°C",
+  "summary": "In the Hearth, Orin told the story of the house that was bigger inside than out. Ivo listened from the doorway and forgot to look severe.",
+  "resources": {
+    "fuel": 74.0,
+    "grain": 62.5,
+    "oil": 34.5,
+    "salt": 44.6
+  },
+  "rooms": {
+    "larder": {
+      "name": "The Larder",
+      "subtitle": "stores, salt, the ledger",
+      "temp_c": 7.1,
+      "damp": 0.46,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": [
+        "Ivo"
+      ]
+    },
+    "hearth": {
+      "name": "The Hearth",
+      "subtitle": "the great fire, the table, the stories",
+      "temp_c": 16.1,
+      "damp": 0.16,
+      "fire": true,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Maren",
+        "Orin"
+      ]
+    },
+    "smokehouse": {
+      "name": "The Smokehouse",
+      "subtitle": "small fire, curing meat, Orin's chair",
+      "temp_c": 5.3,
+      "damp": 0.34,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": [
+        "Tamsin"
+      ]
+    },
+    "scriptorium": {
+      "name": "The Scriptorium",
+      "subtitle": "maps, letters, the unfinished book",
+      "temp_c": 6.7,
+      "damp": 0.34,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Sable",
+        "Ansel"
+      ]
+    },
+    "byre": {
+      "name": "The Byre",
+      "subtitle": "two goats, dry straw, the goat bell",
+      "temp_c": 0.7,
+      "damp": 0.52,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": []
+    },
+    "threshold": {
+      "name": "The Threshold",
+      "subtitle": "porch, door, iron key, what waits outside",
+      "temp_c": 3.1,
+      "damp": 0.63,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Nettle"
+      ]
+    }
+  },
+  "residents": {
+    "maren": {
+      "name": "Maren",
+      "role": "Keeper of the Hearth",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "tend_fire",
+      "deed": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.",
+      "warmth": 88,
+      "satiety": 58,
+      "fatigue": 55,
+      "spirit": 76,
+      "outside": false
+    },
+    "ivo": {
+      "name": "Ivo",
+      "role": "Quartermaster",
+      "room": "larder",
+      "room_name": "The Larder",
+      "deed_kind": "sleep",
+      "deed": "Ivo slept in the Larder with the ledger under his head.",
+      "warmth": 56,
+      "satiety": 56,
+      "fatigue": 32,
+      "spirit": 60,
+      "outside": false
+    },
+    "orin": {
+      "name": "Orin",
+      "role": "Smoker and storyteller",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "tell_story",
+      "deed": "Orin told the story of the house that was bigger inside than out in the Hearth; even Nettle came to listen.",
+      "warmth": 79,
+      "satiety": 53,
+      "fatigue": 64,
+      "spirit": 68,
+      "outside": false
+    },
+    "sable": {
+      "name": "Sable",
+      "role": "Surveyor of the bounds",
+      "room": "scriptorium",
+      "room_name": "The Scriptorium",
+      "deed_kind": "draw_map",
+      "deed": "Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN.",
+      "warmth": 54,
+      "satiety": 54,
+      "fatigue": 57,
+      "spirit": 64,
+      "outside": false
+    },
+    "ansel": {
+      "name": "Ansel",
+      "role": "Scribe",
+      "room": "scriptorium",
+      "room_name": "The Scriptorium",
+      "deed_kind": "write_letter",
+      "deed": "Ansel wrote by lamplight in the Scriptorium: “If you are reading this, the winter has already happened.”",
+      "warmth": 66,
+      "satiety": 54,
+      "fatigue": 35,
+      "spirit": 63,
+      "outside": false
+    },
+    "tamsin": {
+      "name": "Tamsin",
+      "role": "The foundling",
+      "room": "smokehouse",
+      "room_name": "The Smokehouse",
+      "deed_kind": "listen",
+      "deed": "Tamsin sat in the Smokehouse with her ear against the smoke-black door. She said there were two sets of footsteps overhead, and only one of them was hers.",
+      "warmth": 52,
+      "satiety": 57,
+      "fatigue": 50,
+      "spirit": 74,
+      "outside": false
+    },
+    "nettle": {
+      "name": "Nettle",
+      "role": "Dog",
+      "room": "threshold",
+      "room_name": "The Threshold",
+      "deed_kind": "sleep",
+      "deed": "Nettle slept across the threshold, nose toward the door.",
+      "warmth": 43,
+      "satiety": 58,
+      "fatigue": 0,
+      "spirit": 65,
+      "outside": false
+    }
+  },
+  "deeds": [
+    {
+      "resident": "maren",
+      "name": "Maren",
+      "kind": "tend_fire",
+      "room": "hearth",
+      "text": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in."
+    },
+    {
+      "resident": "ivo",
+      "name": "Ivo",
+      "kind": "sleep",
+      "room": "larder",
+      "text": "Ivo slept in the Larder with the ledger under his head."
+    },
+    {
+      "resident": "orin",
+      "name": "Orin",
+      "kind": "tell_story",
+      "room": "hearth",
+      "text": "Orin told the story of the house that was bigger inside than out in the Hearth; even Nettle came to listen."
+    },
+    {
+      "resident": "sable",
+      "name": "Sable",
+      "kind": "draw_map",
+      "room": "scriptorium",
+      "text": "Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN."
+    },
+    {
+      "resident": "ansel",
+      "name": "Ansel",
+      "kind": "write_letter",
+      "room": "scriptorium",
+      "text": "Ansel wrote by lamplight in the Scriptorium: “If you are reading this, the winter has already happened.”"
+    },
+    {
+      "resident": "tamsin",
+      "name": "Tamsin",
+      "kind": "listen",
+      "room": "smokehouse",
+      "text": "Tamsin sat in the Smokehouse with her ear against the smoke-black door. She said there were two sets of footsteps overhead, and only one of them was hers."
+    },
+    {
+      "resident": "nettle",
+      "name": "Nettle",
+      "kind": "sleep",
+      "room": "threshold",
+      "text": "Nettle slept across the threshold, nose toward the door."
+    }
+  ],
+  "events": [
+    {
+      "kind": "story",
+      "text": "In the Hearth, Orin told the story of the house that was bigger inside than out. Ivo listened from the doorway and forgot to look severe."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "Snow came through the smoke hole in small white flakes and vanished before it reached the floor."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "Nettle went out once and came back white to the shoulders, wearing snow like a coat."
+    }
+  ],
+  "open_threads": [],
+  "resolved_threads": [],
+  "objects": {
+    "iron_key": {
+      "name": "the iron key",
+      "location": "threshold",
+      "moved_night": 0
+    },
+    "brass_compass": {
+      "name": "the brass compass",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "ledger": {
+      "name": "the ledger",
+      "location": "larder",
+      "moved_night": 0
+    },
+    "salt_tin": {
+      "name": "the salt tin",
+      "location": "threshold",
+      "moved_night": 3
+    },
+    "flint": {
+      "name": "the flint",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "unfinished_letter": {
+      "name": "the unfinished letter",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "wooden_comb": {
+      "name": "the wooden comb",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "goat_bell": {
+      "name": "the goat bell",
+      "location": "byre",
+      "moved_night": 0
+    },
+    "tin_cup": {
+      "name": "the dented tin cup",
+      "location": "smokehouse",
+      "moved_night": 1
+    },
+    "tar_pot": {
+      "name": "the tar pot",
+      "location": "larder",
+      "moved_night": 0
+    }
+  },
+  "numbers": {
+    "hearth_temp": 16.1,
+    "coldest_room": "byre",
+    "coldest_temp": 0.7,
+    "warmest_room": "hearth",
+    "warmest_temp": 16.1,
+    "mean_temp": 6.5,
+    "fire_level": 1.0,
+    "fuel_start": 78.9,
+    "fuel_gathered": 0.0,
+    "fuel_burn": 4.86,
+    "fuel_end": 74.0,
+    "open_threads": 0
+  }
+}

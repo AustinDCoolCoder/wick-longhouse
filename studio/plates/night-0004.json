@@ -1,0 +1,17 @@
+{
+  "night": 4,
+  "title": "Plate 004 — Snow",
+  "weather": {
+    "kind": "snow",
+    "label": "Snow",
+    "temp_c": -2.2,
+    "wind": 3.0,
+    "precip": 0.47,
+    "cloud": 0.96,
+    "line": "Snow fell without wind, filling the yard and the ruts and the quiet."
+  },
+  "summary": "In the Hearth, Orin told the story of the house that was bigger inside than out. Ivo listened from the doorway and forgot to look severe.",
+  "generated_at": "2026-12-24T16:03:40+10:30",
+  "file": "studio/plates/night-0004.svg",
+  "source": "engine/plate.py"
+}

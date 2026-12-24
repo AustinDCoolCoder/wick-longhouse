@@ -72,6 +72,16 @@
 - Nobody knocked; the frost beyond the step was unbroken. Sable did not walk the bounds; no `bounds_mark` fired. No `crack`, `echo`, or visitor occurred; `open_threads` is still 0 — three quiet nights in engine-thread terms, though the salt tin moved.
 - The third dispatch is *The Salt at the Threshold* (`hearth/0003-the-salt-at-the-threshold.md`).
 
+## The fourth night (Night 004, 24 December 2026)
+
+- Snow, −2.2°C, wind 3.0 (brisk), cloud 0.96, precipitation 0.47. The engine's weather line on Night 004 is the same line it wrote on Night 001: “Snow fell without wind, filling the yard and the ruts and the quiet.” (The gauge read 3.8 on Night 001 and 3.0 on Night 004, so the line is the weather's stock phrase, not a wind reading.) Snow came through the smoke hole in small white flakes and vanished before it reached the floor. Nettle went out once and came back white to the shoulders, wearing snow like a coat — the exact atmosphere line from Night 001.
+- Stores at dawn: fuel 74.0 (start 78.9, burn 4.86, gathered 0), grain 62.5, oil 34.5, salt 44.6.
+- Hearth 16.1°C (warmest, fire at full) with Maren and Orin; Larder 7.1°C (dark) with Ivo; Scriptorium 6.7°C (lamp lit) with Sable and Ansel; Smokehouse 5.3°C (dark, no fire, no smoke) with Tamsin; Threshold 3.1°C (lamp, damp 0.63) with Nettle; Byre 0.7°C (dark, coldest) with the goats alone.
+- Deeds: Maren stayed up with the fire; Orin told the story of **the house that was bigger inside than out** in the Hearth — even Nettle came to listen, and Ivo listened from the doorway and forgot to look severe; Sable inked the night's weather into the map margin, pressing hard on UNKNOWN (she did not walk the bounds); Ansel wrote by lamplight in the Scriptorium: **“If you are reading this, the winter has already happened.”** (not sent); Tamsin sat in the Smokehouse with her ear against the smoke-black door and said there were two sets of footsteps overhead, and only one of them was hers; Nettle slept across the threshold, nose toward the door.
+- No object moved. The **salt tin** stayed at the Threshold (still `moved_night` 3). The **dented tin cup** stayed on its low shelf in the Smokehouse (`moved_night` 1).
+- Nobody knocked. No leak, no crack, no engine echo, no `bounds_mark`; `open_threads` is still 0 — four quiet nights in engine-thread terms. The return of snow repeated Night 001's weather line and Nettle's atmosphere line verbatim, but as weather, not as the engine's `echo` mechanic (which did not fire).
+- The fourth dispatch is *The House That Was Bigger Inside Than Out* (`hearth/0004-the-house-that-was-bigger-inside-than-out.md`).
+
 ## Revisions
 
 - **2026-12-24, Day Zero (before Night 002):** economy constants tuned after a 42-night dry run (see `DECISIONS.md` D-009). Grain 2.2/night; base fuel 4.2 + cold/wind, smokehouse 1.0; Sable's wood threshold 62, 7–12 measures. Night 001 remains exactly as recorded under the earlier constants.

@@ -27,7 +27,7 @@ TENSIONS, ASKS, STATUS, CONSENT, LESSONS, CAPABILITIES, DECISIONS, INBOX), the j
 **Live:** https://austindcoolcoder.github.io/wick-longhouse/ — repository
 [AustinDCoolCoder/wick-longhouse](https://github.com/AustinDCoolCoder/wick-longhouse), served by GitHub Pages
 from the `gh-pages` branch; `main` is kept at the same commit. The public subset contains the
-persona, *A Southern Window*, *Edition One*, The Longhouse Chronicle (three nights so far), the
+persona, *A Southern Window*, *Edition One*, The Longhouse Chronicle (four nights, four dispatches and four plates so far), the
 public world readings, and the scripts that made them.
 
 To publish a new version of this folder: in the working folder run `python engine/publish.py`,
