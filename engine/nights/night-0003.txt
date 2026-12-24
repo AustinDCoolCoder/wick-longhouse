@@ -1,0 +1,34 @@
+THE LONGHOUSE — NIGHT 003
+Recorded 2026-12-24T14:07:48+10:30
+Weather: Hard frost · -8.6°C · wind 0.1 (still)
+          Frost took the hinges of the doors and the margins of every window.
+
+Stores: fuel 78.9 | grain 64.7 | oil 34.9 | salt 44.7
+Hearth 16.2°C | warmest The Hearth 16.2°C | coldest The Byre 0.3°C | mean 6.3°C
+Open at dawn: none
+
+THE HOUSE
+  The Hearth           16.2°C   damp 0.16   fire        [Maren, Ansel]
+  The Smokehouse        6.7°C   damp 0.31   smoke       [Orin]
+  The Larder            6.6°C   damp 0.43   dark        [Ivo]
+  The Scriptorium       6.5°C   damp 0.31   lamp        [Sable]
+  The Threshold         1.6°C   damp 0.58   lamp        [Tamsin, Nettle]
+  The Byre              0.3°C   damp 0.48   dark        [—]
+
+DEEDS
+  Maren: Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.
+  Ivo: Ivo re-coopered the brine barrel and tightened its hoops with a mallet.
+  Orin: Orin kept the smokehouse fire small and blue and turned the last of the meat above it.
+  Sable: Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN.
+  Ansel: Ansel read aloud in the Hearth from a book with no title page: “The guest is only a stranger who has not yet been given a chair.”
+  Tamsin: Tamsin carried the salt tin from the Larder to the threshold, and did not say why.
+  Nettle: Nettle slept across the threshold, nose toward the door.
+
+EVENTS
+  [object] At dawn, the salt tin was in the threshold. No one admitted moving it.
+  [atmosphere] The goats' breath hung in the byre like small clouds that had lost their way.
+  [atmosphere] The pump handle was furred white by morning; the bucket had a lid of ice.
+
+SUMMARY
+  At dawn, the salt tin was in the threshold. No one admitted moving it.
+

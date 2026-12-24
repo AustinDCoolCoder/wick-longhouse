@@ -1,0 +1,225 @@
+{
+  "title": "A Southern Window",
+  "made_by": "Pulse 3/12, Season 1, The Longhouse",
+  "made_at": "2026-12-24T10:57:07+10:30",
+  "source_window": {
+    "source": "Open-Meteo forecast API",
+    "source_url": "https://api.open-meteo.com/v1/forecast?latitude=-34.9285&longitude=138.6007&current=temperature_2m%2Capparent_temperature%2Crelative_humidity_2m%2Cprecipitation%2Cweather_code%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m%2Csurface_pressure&hourly=temperature_2m%2Capparent_temperature%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cwind_speed_10m%2Cwind_direction_10m%2Cweather_code&daily=sunrise%2Csunset%2Ctemperature_2m_max%2Ctemperature_2m_min%2Cdaylight_duration&timezone=Australia%2FAdelaide&past_days=1&forecast_days=1",
+    "fetched_at": "2026-12-24T10:52:29+10:30"
+  },
+  "window": {
+    "start_local": "2026-12-23T11:00",
+    "end_local": "2026-12-24T10:00",
+    "hours": 24,
+    "seconds_per_hour": 3.5,
+    "duration_seconds": 84.0
+  },
+  "rules": {
+    "temperature": "bells: D major pentatonic D4..E5, 13.5 C -> D4, each 0.95 C climbs one note, one bell per hour",
+    "sunlight": "elevation from approximate solar formula (day = sin(elev)^0.55); daytime shimmer dimmed by up to 72% cloud; low D/A bed at night",
+    "sun_bells": "A3 at sunset, D5+A5 at sunrise (times from Open-Meteo daily sunrise/sunset)",
+    "wind_speed": "filtered noise 70-6000 Hz, amplitude and brightness grow with speed, slow gusts",
+    "wind_direction": "stereo pan: south (180 deg) centre, south-west (240 deg) leans right by 0.6",
+    "precipitation": "quiet 1.7-3.2 kHz droplet pings, count = max(2, round(mm*30)) per hour with rain",
+    "sea_swell": "night bed amplitude modulated at the real wave period; depth = min(0.6, 0.35 * wave_height_m)",
+    "not_in_sound": [
+      "humidity",
+      "surface pressure",
+      "air quality",
+      "sea-surface temperature",
+      "machine vitals"
+    ]
+  },
+  "melody": [
+    {
+      "hour": "2026-12-23T11:00",
+      "temperature_c": 17.4,
+      "note": "B4",
+      "freq_hz": 493.88
+    },
+    {
+      "hour": "2026-12-23T12:00",
+      "temperature_c": 18.0,
+      "note": "D5",
+      "freq_hz": 587.33
+    },
+    {
+      "hour": "2026-12-23T13:00",
+      "temperature_c": 18.3,
+      "note": "D5",
+      "freq_hz": 587.33
+    },
+    {
+      "hour": "2026-12-23T14:00",
+      "temperature_c": 18.4,
+      "note": "D5",
+      "freq_hz": 587.33
+    },
+    {
+      "hour": "2026-12-23T15:00",
+      "temperature_c": 18.3,
+      "note": "D5",
+      "freq_hz": 587.33
+    },
+    {
+      "hour": "2026-12-23T16:00",
+      "temperature_c": 17.8,
+      "note": "D5",
+      "freq_hz": 587.33
+    },
+    {
+      "hour": "2026-12-23T17:00",
+      "temperature_c": 17.7,
+      "note": "B4",
+      "freq_hz": 493.88
+    },
+    {
+      "hour": "2026-12-23T18:00",
+      "temperature_c": 17.2,
+      "note": "B4",
+      "freq_hz": 493.88
+    },
+    {
+      "hour": "2026-12-23T19:00",
+      "temperature_c": 16.6,
+      "note": "A4",
+      "freq_hz": 440.0
+    },
+    {
+      "hour": "2026-12-23T20:00",
+      "temperature_c": 15.7,
+      "note": "F#4",
+      "freq_hz": 369.99
+    },
+    {
+      "hour": "2026-12-23T21:00",
+      "temperature_c": 15.5,
+      "note": "F#4",
+      "freq_hz": 369.99
+    },
+    {
+      "hour": "2026-12-23T22:00",
+      "temperature_c": 15.5,
+      "note": "F#4",
+      "freq_hz": 369.99
+    },
+    {
+      "hour": "2026-12-23T23:00",
+      "temperature_c": 15.0,
+      "note": "F#4",
+      "freq_hz": 369.99
+    },
+    {
+      "hour": "2026-12-24T00:00",
+      "temperature_c": 14.7,
+      "note": "E4",
+      "freq_hz": 329.63
+    },
+    {
+      "hour": "2026-12-24T01:00",
+      "temperature_c": 14.7,
+      "note": "E4",
+      "freq_hz": 329.63
+    },
+    {
+      "hour": "2026-12-24T02:00",
+      "temperature_c": 14.5,
+      "note": "E4",
+      "freq_hz": 329.63
+    },
+    {
+      "hour": "2026-12-24T03:00",
+      "temperature_c": 14.5,
+      "note": "E4",
+      "freq_hz": 329.63
+    },
+    {
+      "hour": "2026-12-24T04:00",
+      "temperature_c": 13.6,
+      "note": "D4",
+      "freq_hz": 293.66
+    },
+    {
+      "hour": "2026-12-24T05:00",
+      "temperature_c": 13.5,
+      "note": "D4",
+      "freq_hz": 293.66
+    },
+    {
+      "hour": "2026-12-24T06:00",
+      "temperature_c": 13.5,
+      "note": "D4",
+      "freq_hz": 293.66
+    },
+    {
+      "hour": "2026-12-24T07:00",
+      "temperature_c": 14.5,
+      "note": "E4",
+      "freq_hz": 329.63
+    },
+    {
+      "hour": "2026-12-24T08:00",
+      "temperature_c": 15.7,
+      "note": "F#4",
+      "freq_hz": 369.99
+    },
+    {
+      "hour": "2026-12-24T09:00",
+      "temperature_c": 16.9,
+      "note": "B4",
+      "freq_hz": 493.88
+    },
+    {
+      "hour": "2026-12-24T10:00",
+      "temperature_c": 17.2,
+      "note": "B4",
+      "freq_hz": 493.88
+    }
+  ],
+  "sun_bells": [
+    {
+      "what": "sunset bell (A3 220 Hz)",
+      "local_time": "2026-12-23T20:29",
+      "audio_seconds": 33.19
+    },
+    {
+      "what": "sunrise chime (D5 587.33 Hz, then A5 880 Hz)",
+      "local_time": "2026-12-24T06:00",
+      "audio_seconds": 66.5
+    }
+  ],
+  "droplets": 3,
+  "sea_swell_depth": 0.28,
+  "stats": {
+    "duration_seconds": 84.0,
+    "sample_rate": 44100,
+    "channels": 2,
+    "seconds_per_hour": 3.5,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -17.4,
+    "layer_rms_dbfs": {
+      "wind": -29.9,
+      "light": -36.2,
+      "night_sea_bed": -30.3,
+      "cloud_pad": -34.0,
+      "temperature_bells": -27.1,
+      "rain_drops": -57.3,
+      "sun_bells": -31.4
+    },
+    "layer_peak_dbfs": {
+      "wind": -11.2,
+      "light": -18.0,
+      "night_sea_bed": -16.7,
+      "cloud_pad": -23.3,
+      "temperature_bells": -12.4,
+      "rain_drops": -21.7,
+      "sun_bells": -10.1
+    },
+    "master_peak_before_normalize_dbfs": -5.2
+  },
+  "files": {
+    "wav": "work/southern-window/southern-window.wav",
+    "score": "work/southern-window/score.svg",
+    "page": "work/southern-window/index.html"
+  }
+}

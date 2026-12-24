@@ -1,0 +1,17 @@
+{
+  "night": 1,
+  "title": "Plate 001 — Snow",
+  "weather": {
+    "kind": "snow",
+    "label": "Snow",
+    "temp_c": -0.3,
+    "wind": 3.8,
+    "precip": 0.46,
+    "cloud": 0.9,
+    "line": "Snow fell without wind, filling the yard and the ruts and the quiet."
+  },
+  "summary": "At dawn, the dented tin cup was in the Smokehouse. No one admitted moving it.",
+  "generated_at": "2026-12-24T07:57:52+10:30",
+  "file": "studio/plates/night-0001.svg",
+  "source": "engine/plate.py"
+}

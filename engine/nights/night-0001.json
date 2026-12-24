@@ -1,0 +1,322 @@
+{
+  "night": 1,
+  "generated_at": "2026-12-24T07:57:52+10:30",
+  "weather": {
+    "kind": "snow",
+    "label": "Snow",
+    "temp_c": -0.3,
+    "wind": 3.8,
+    "precip": 0.46,
+    "cloud": 0.9,
+    "line": "Snow fell without wind, filling the yard and the ruts and the quiet."
+  },
+  "weather_line": "Snow fell without wind, filling the yard and the ruts and the quiet.",
+  "headline": "Snow · -0.3°C",
+  "summary": "At dawn, the dented tin cup was in the Smokehouse. No one admitted moving it.",
+  "resources": {
+    "fuel": 91.3,
+    "grain": 69.1,
+    "oil": 35.6,
+    "salt": 44.9
+  },
+  "rooms": {
+    "larder": {
+      "name": "The Larder",
+      "subtitle": "stores, salt, the ledger",
+      "temp_c": 7.4,
+      "damp": 0.41,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": [
+        "Ivo"
+      ]
+    },
+    "hearth": {
+      "name": "The Hearth",
+      "subtitle": "the great fire, the table, the stories",
+      "temp_c": 16.5,
+      "damp": 0.18,
+      "fire": true,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Maren"
+      ]
+    },
+    "smokehouse": {
+      "name": "The Smokehouse",
+      "subtitle": "small fire, curing meat, Orin's chair",
+      "temp_c": 9.6,
+      "damp": 0.31,
+      "fire": false,
+      "smoke": true,
+      "lit": false,
+      "occupants": [
+        "Orin",
+        "Tamsin"
+      ]
+    },
+    "scriptorium": {
+      "name": "The Scriptorium",
+      "subtitle": "maps, letters, the unfinished book",
+      "temp_c": 8.2,
+      "damp": 0.29,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Sable",
+        "Ansel"
+      ]
+    },
+    "byre": {
+      "name": "The Byre",
+      "subtitle": "two goats, dry straw, the goat bell",
+      "temp_c": 4.9,
+      "damp": 0.46,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": []
+    },
+    "threshold": {
+      "name": "The Threshold",
+      "subtitle": "porch, door, iron key, what waits outside",
+      "temp_c": 4.5,
+      "damp": 0.55,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Nettle"
+      ]
+    }
+  },
+  "residents": {
+    "maren": {
+      "name": "Maren",
+      "role": "Keeper of the Hearth",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "tend_fire",
+      "deed": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.",
+      "warmth": 79,
+      "satiety": 66,
+      "fatigue": 42,
+      "spirit": 68,
+      "outside": false
+    },
+    "ivo": {
+      "name": "Ivo",
+      "role": "Quartermaster",
+      "room": "larder",
+      "room_name": "The Larder",
+      "deed_kind": "count_stores",
+      "deed": "Ivo counted the stores twice — fuel 98, grain 72 — and wrote the smaller figure in the ledger.",
+      "warmth": 57,
+      "satiety": 63,
+      "fatigue": 42,
+      "spirit": 60,
+      "outside": false
+    },
+    "orin": {
+      "name": "Orin",
+      "role": "Smoker and storyteller",
+      "room": "smokehouse",
+      "room_name": "The Smokehouse",
+      "deed_kind": "tend_smoke",
+      "deed": "Orin kept the smokehouse fire small and blue and turned the last of the meat above it.",
+      "warmth": 63,
+      "satiety": 61,
+      "fatigue": 49,
+      "spirit": 71,
+      "outside": false
+    },
+    "sable": {
+      "name": "Sable",
+      "role": "Surveyor of the bounds",
+      "room": "scriptorium",
+      "room_name": "The Scriptorium",
+      "deed_kind": "draw_map",
+      "deed": "Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN.",
+      "warmth": 60,
+      "satiety": 63,
+      "fatigue": 47,
+      "spirit": 64,
+      "outside": false
+    },
+    "ansel": {
+      "name": "Ansel",
+      "role": "Scribe",
+      "room": "scriptorium",
+      "room_name": "The Scriptorium",
+      "deed_kind": "sleep",
+      "deed": "Ansel slept at his desk in the Scriptorium, ink drying on the nib.",
+      "warmth": 58,
+      "satiety": 62,
+      "fatigue": 28,
+      "spirit": 58,
+      "outside": false
+    },
+    "tamsin": {
+      "name": "Tamsin",
+      "role": "The foundling",
+      "room": "smokehouse",
+      "room_name": "The Smokehouse",
+      "deed_kind": "collect",
+      "deed": "Tamsin carried the dented tin cup from the Hearth to the Smokehouse, and did not say why.",
+      "warmth": 64,
+      "satiety": 66,
+      "fatigue": 41,
+      "spirit": 72,
+      "outside": false
+    },
+    "nettle": {
+      "name": "Nettle",
+      "role": "Dog",
+      "room": "threshold",
+      "room_name": "The Threshold",
+      "deed_kind": "sleep",
+      "deed": "Nettle slept across the threshold, nose toward the door.",
+      "warmth": 56,
+      "satiety": 67,
+      "fatigue": 13,
+      "spirit": 73,
+      "outside": false
+    }
+  },
+  "deeds": [
+    {
+      "resident": "maren",
+      "name": "Maren",
+      "kind": "tend_fire",
+      "room": "hearth",
+      "text": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in."
+    },
+    {
+      "resident": "ivo",
+      "name": "Ivo",
+      "kind": "count_stores",
+      "room": "larder",
+      "text": "Ivo counted the stores twice — fuel 98, grain 72 — and wrote the smaller figure in the ledger."
+    },
+    {
+      "resident": "orin",
+      "name": "Orin",
+      "kind": "tend_smoke",
+      "room": "smokehouse",
+      "text": "Orin kept the smokehouse fire small and blue and turned the last of the meat above it."
+    },
+    {
+      "resident": "sable",
+      "name": "Sable",
+      "kind": "draw_map",
+      "room": "scriptorium",
+      "text": "Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN."
+    },
+    {
+      "resident": "ansel",
+      "name": "Ansel",
+      "kind": "sleep",
+      "room": "scriptorium",
+      "text": "Ansel slept at his desk in the Scriptorium, ink drying on the nib."
+    },
+    {
+      "resident": "tamsin",
+      "name": "Tamsin",
+      "kind": "collect",
+      "room": "smokehouse",
+      "text": "Tamsin carried the dented tin cup from the Hearth to the Smokehouse, and did not say why."
+    },
+    {
+      "resident": "nettle",
+      "name": "Nettle",
+      "kind": "sleep",
+      "room": "threshold",
+      "text": "Nettle slept across the threshold, nose toward the door."
+    }
+  ],
+  "events": [
+    {
+      "kind": "object",
+      "text": "At dawn, the dented tin cup was in the Smokehouse. No one admitted moving it."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "Nettle went out once and came back white to the shoulders, wearing snow like a coat."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "Snow came through the smoke hole in small white flakes and vanished before it reached the floor."
+    }
+  ],
+  "open_threads": [],
+  "resolved_threads": [],
+  "objects": {
+    "iron_key": {
+      "name": "the iron key",
+      "location": "threshold",
+      "moved_night": 0
+    },
+    "brass_compass": {
+      "name": "the brass compass",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "ledger": {
+      "name": "the ledger",
+      "location": "larder",
+      "moved_night": 0
+    },
+    "salt_tin": {
+      "name": "the salt tin",
+      "location": "larder",
+      "moved_night": 0
+    },
+    "flint": {
+      "name": "the flint",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "unfinished_letter": {
+      "name": "the unfinished letter",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "wooden_comb": {
+      "name": "the wooden comb",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "goat_bell": {
+      "name": "the goat bell",
+      "location": "byre",
+      "moved_night": 0
+    },
+    "tin_cup": {
+      "name": "the dented tin cup",
+      "location": "smokehouse",
+      "moved_night": 1
+    },
+    "tar_pot": {
+      "name": "the tar pot",
+      "location": "larder",
+      "moved_night": 0
+    }
+  },
+  "numbers": {
+    "hearth_temp": 16.5,
+    "coldest_room": "threshold",
+    "coldest_temp": 4.5,
+    "warmest_room": "hearth",
+    "warmest_temp": 16.5,
+    "mean_temp": 8.52,
+    "fire_level": 1.0,
+    "fuel_start": 98.0,
+    "fuel_gathered": 0.0,
+    "fuel_burn": 6.67,
+    "fuel_end": 91.3,
+    "open_threads": 0
+  }
+}

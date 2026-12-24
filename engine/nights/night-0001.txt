@@ -1,0 +1,34 @@
+THE LONGHOUSE — NIGHT 001
+Recorded 2026-12-24T07:57:52+10:30
+Weather: Snow · -0.3°C · wind 3.8 (brisk)
+          Snow fell without wind, filling the yard and the ruts and the quiet.
+
+Stores: fuel 91.3 | grain 69.1 | oil 35.6 | salt 44.9
+Hearth 16.5°C | warmest The Hearth 16.5°C | coldest The Threshold 4.5°C | mean 8.5°C
+Open at dawn: none
+
+THE HOUSE
+  The Hearth           16.5°C   damp 0.18   fire        [Maren]
+  The Smokehouse        9.6°C   damp 0.31   smoke       [Orin, Tamsin]
+  The Scriptorium       8.2°C   damp 0.29   lamp        [Sable, Ansel]
+  The Larder            7.4°C   damp 0.41   dark        [Ivo]
+  The Byre              4.9°C   damp 0.46   dark        [—]
+  The Threshold         4.5°C   damp 0.55   lamp        [Nettle]
+
+DEEDS
+  Maren: Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.
+  Ivo: Ivo counted the stores twice — fuel 98, grain 72 — and wrote the smaller figure in the ledger.
+  Orin: Orin kept the smokehouse fire small and blue and turned the last of the meat above it.
+  Sable: Sable inked the night's weather into the margin of the map, pressing hard on the word UNKNOWN.
+  Ansel: Ansel slept at his desk in the Scriptorium, ink drying on the nib.
+  Tamsin: Tamsin carried the dented tin cup from the Hearth to the Smokehouse, and did not say why.
+  Nettle: Nettle slept across the threshold, nose toward the door.
+
+EVENTS
+  [object] At dawn, the dented tin cup was in the Smokehouse. No one admitted moving it.
+  [atmosphere] Nettle went out once and came back white to the shoulders, wearing snow like a coat.
+  [atmosphere] Snow came through the smoke hole in small white flakes and vanished before it reached the floor.
+
+SUMMARY
+  At dawn, the dented tin cup was in the Smokehouse. No one admitted moving it.
+

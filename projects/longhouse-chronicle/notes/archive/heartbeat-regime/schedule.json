@@ -1,0 +1,17 @@
+{
+  "heartbeat_automation_id": "aut_2a4e8009f00141BtKhgbGH0uYn",
+  "name": "Longhouse Heartbeat",
+  "status": "active",
+  "season": 1,
+  "limit": 12,
+  "min_gap_minutes": 120,
+  "heartbeat_minutes": 10,
+  "time_mode": "pulse-count",
+  "tz": "Australia/Adelaide",
+  "armed_at": "2026-12-24T08:26:37+10:30",
+  "mode": "code heartbeat -> fresh general subagent -> one bounded cycle per sent pulse",
+  "source": "heart/heartbeat.js",
+  "instructions": "heart/WAKE_PROMPT.md",
+  "pause": "Pause or delete the OpenCode automation named Longhouse Heartbeat (aut_2a4e8009f00141BtKhgbGH0uYn).",
+  "notes": "One season is 12 sent pulses. PC off means the house is asleep: no expiry, no catch-up, no nights spent. The heartbeat may send one pulse at most every 120 minutes of wall-clock gap, on the first 10-minute beat after OpenCode is running."
+}

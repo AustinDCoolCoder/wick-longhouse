@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t d">
+  <title id="t">Wick — the mark</title>
+  <desc id="d">A tallow flame on a single wick, standing inside a line-drawn doorway arch.</desc>
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3cf"/>
+      <stop offset="0.45" stop-color="#f3c78f"/>
+      <stop offset="0.8" stop-color="#f0b064"/>
+      <stop offset="1" stop-color="#e9944b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0b064" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0b064" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="27" r="15" fill="url(#glow)"/>
+  <path d="M10 56 V38 A22 22 0 0 1 54 38 V56" fill="none" stroke="#efe4cf" stroke-opacity="0.62" stroke-width="2" stroke-linecap="round"/>
+  <path d="M15 56 V39 A17 17 0 0 1 49 39 V56" fill="none" stroke="#8fa9bc" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M10 56 H54" fill="none" stroke="#f3c78f" stroke-opacity="0.85" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32 50 C31.2 43 32.8 37 32 31" fill="none" stroke="#efe4cf" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M32 17 C35.6 22 37 26.5 32 31.5 C27 26.5 28.4 22 32 17 Z" fill="url(#flame)"/>
+  <path d="M32 23.5 C33.5 25.5 33.7 27.5 32.2 29.3 C30.6 27.6 30.6 25.5 32 23.5 Z" fill="#fff8e6" fill-opacity="0.7"/>
+</svg>

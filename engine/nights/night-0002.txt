@@ -1,0 +1,34 @@
+THE LONGHOUSE — NIGHT 002
+Recorded 2026-12-24T08:36:48+10:30
+Weather: Low cloud · -1.2°C · wind 2.9 (brisk)
+          The cloud sat low and flat, like a lid set on the valley.
+
+Stores: fuel 86.8 | grain 66.9 | oil 35.2 | salt 44.8
+Hearth 17.4°C | warmest The Hearth 17.4°C | coldest The Byre 3.6°C | mean 8.2°C
+Open at dawn: none
+
+THE HOUSE
+  The Hearth           17.4°C   damp 0.17   fire        [Maren, Orin, Ansel, Tamsin]
+  The Scriptorium       8.3°C   damp 0.30   lamp        [—]
+  The Larder            8.0°C   damp 0.42   dark        [—]
+  The Smokehouse        7.3°C   damp 0.32   dark        [—]
+  The Threshold         4.8°C   damp 0.57   lamp        [Ivo, Sable, Nettle]
+  The Byre              3.6°C   damp 0.47   dark        [—]
+
+DEEDS
+  Maren: Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.
+  Ivo: Ivo barred the door and tried the iron key twice, as was his habit.
+  Orin: Orin told the story of the door that only opened inward in the Hearth; even Nettle came to listen.
+  Sable: Sable walked the bounds under the low cloud and came back with mud to the knee.
+  Ansel: Ansel read aloud in the Hearth from a book with no title page: “Count the rooms you have not entered and you will not sleep.”
+  Tamsin: Tamsin sat in the Hearth with her ear against the chimney breast. She heard the house settle, and was disappointed; she had hoped for more.
+  Nettle: Nettle barked once at the dark beyond the threshold, then put her head on her paws.
+
+EVENTS
+  [story] In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel.
+  [atmosphere] The crows were quiet all evening, which Ivo said was either good or very bad.
+  [atmosphere] The house creaked as it cooled, each room settling by a different clock.
+
+SUMMARY
+  In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel.
+

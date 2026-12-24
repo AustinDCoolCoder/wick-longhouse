@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" role="img" aria-labelledby="plateTitle plateDesc">
+<title id="plateTitle">Plate 002 — The Longhouse, Low cloud</title>
+<desc id="plateDesc">In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080c12"/>
+      <stop offset="0.42" stop-color="#0d1520"/>
+      <stop offset="0.74" stop-color="#14171c"/>
+      <stop offset="1" stop-color="#0c0d10"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f4e8cf" stop-opacity="0.30"/>
+      <stop offset="0.35" stop-color="#d9c7a5" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#d9c7a5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hearthAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f2a455" stop-opacity="0.34"/>
+      <stop offset="0.38" stop-color="#d97a35" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#d97a35" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd58f" stop-opacity="0.85"/>
+      <stop offset="0.32" stop-color="#f09a45" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#d8692e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.0"/>
+      <stop offset="0.78" stop-color="#000" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080a0d" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#080a0d" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#07090c" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="ruleFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ecdfc8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ecdfc8" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="smallBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" seed="190" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+    <radialGradient id="skyless" cx="503" cy="978" r="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0a455" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#f0a455" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect width="1200" height="1500" fill="#0a0d11"/>
+<rect width="1200" height="1500" fill="url(#sky)"/>
+<circle cx="1020" cy="208" r="150" fill="url(#moonGlow)"/>
+<circle cx="1020" cy="208" r="56" fill="#f1e4c8" opacity="0.28"/>
+<circle cx="1002" cy="194" r="9" fill="#d8c9ac" opacity="0.32"/>
+<circle cx="1036" cy="218" r="12" fill="#d8c9ac" opacity="0.32"/>
+<circle cx="1016" cy="232" r="6" fill="#d8c9ac" opacity="0.32"/>
+<ellipse cx="835.7" cy="142.4" rx="229.3" ry="43.3" fill="#aab7c4" opacity="0.18" filter="url(#softBlur)"/>
+<ellipse cx="841.3" cy="485.1" rx="213.8" ry="28.2" fill="#aab7c4" opacity="0.11" filter="url(#softBlur)"/>
+<ellipse cx="804.5" cy="156.8" rx="283.6" ry="46.2" fill="#aab7c4" opacity="0.25" filter="url(#softBlur)"/>
+<ellipse cx="545.0" cy="391.8" rx="152.5" ry="41.6" fill="#aab7c4" opacity="0.14" filter="url(#softBlur)"/>
+<ellipse cx="766.3" cy="323.4" rx="152.9" ry="49.4" fill="#aab7c4" opacity="0.18" filter="url(#softBlur)"/>
+<ellipse cx="695.6" cy="464.1" rx="278.6" ry="41.6" fill="#aab7c4" opacity="0.20" filter="url(#softBlur)"/>
+<text x="64" y="76" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="13" letter-spacing="4.2" fill="#ecdfc8" opacity="0.88">THE LONGHOUSE</text>
+<text x="1136" y="76" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11.5" letter-spacing="1.8" fill="rgba(236,223,200,0.42)">PLATES FROM A HOUSE THAT KEEPS ITS OWN NUMBERS</text>
+<line x1="64" y1="96" x2="1136" y2="96" stroke="#ecdfc8" stroke-opacity="0.26" stroke-width="1"/>
+<text x="68" y="134" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12.5" letter-spacing="5" fill="rgba(236,223,200,0.72)">NIGHT</text>
+<text x="58" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="184" fill="#ecdfc8" letter-spacing="-4">002</text>
+<line x1="478" y1="128" x2="478" y2="302" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<text x="512" y="152" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3.4" fill="#f0b064">LOW CLOUD</text>
+<text x="512" y="214" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#ecdfc8">-1.2°C</text>
+<text x="512" y="246" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="rgba(236,223,200,0.72)">wind 2.9 · brisk   precip 0.07</text>
+<text x="512" y="268" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="rgba(236,223,200,0.72)">mean heat 8.2°C · fire 100% · dawn stores 87</text>
+<text x="512" y="290" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="rgba(236,223,200,0.72)">open at dawn: 0   night of 24 DEC 2026 · 08:36</text>
+<text x="68" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#ecdfc8">In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather</text>
+<text x="68" y="401" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="normal" fill="rgba(236,223,200,0.72)">kept its own counsel.</text>
+<ellipse cx="503" cy="978" rx="430" ry="300" fill="url(#hearthAura)"/>
+<line x1="64" y1="1321" x2="1136" y2="1321" stroke="#ecdfc8" stroke-opacity="0.24" stroke-width="1"/>
+<line x1="1083.1" y1="1321" x2="1083.8" y2="1316.4" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1102.1" y1="1321" x2="1100.3" y2="1316.8" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="86.4" y1="1321" x2="85.5" y2="1314.5" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="78.9" y1="1321" x2="78.7" y2="1314.4" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="109.7" y1="1321" x2="111.9" y2="1314.2" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<line x1="1086.6" y1="1321" x2="1087.3" y2="1316.5" stroke="#ecdfc8" stroke-opacity="0.22" stroke-width="1"/>
+<ellipse cx="503" cy="1325" rx="360" ry="46" fill="#f0b064" opacity="0.08" filter="url(#softBlur)"/>
+<rect x="115.0" y="697.0" width="208.0" height="499.2" fill="#030405" opacity="0.55"/>
+<rect x="108.0" y="688.0" width="208.0" height="499.2" fill="#362823"/>
+<rect x="108.0" y="688.0" width="208.0" height="499.2" fill="url(#floorFade)"/>
+<line x1="163.7" y1="945.6" x2="265.2" y2="945.6" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="127.2" y1="786.2" x2="274.6" y2="786.2" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="129.2" y1="958.8" x2="254.1" y2="958.8" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="158.9" y1="884.8" x2="262.7" y2="884.8" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="113.0" y="693.0" width="198.0" height="489.2" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="323.0" y="697.0" width="374.4" height="499.2" fill="#030405" opacity="0.55"/>
+<rect x="316.0" y="688.0" width="374.4" height="499.2" fill="#60351e"/>
+<rect x="316.0" y="688.0" width="374.4" height="499.2" fill="#f0b064" opacity="0.11"/>
+<rect x="316.0" y="688.0" width="374.4" height="499.2" fill="url(#floorFade)"/>
+<line x1="380.9" y1="881.4" x2="655.3" y2="881.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="339.9" y1="898.1" x2="536.8" y2="898.1" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="436.8" y1="823.4" x2="538.8" y2="823.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="380.6" y1="954.2" x2="627.7" y2="954.2" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="381.3" y1="819.9" x2="621.2" y2="819.9" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="381.6" y1="858.6" x2="559.4" y2="858.6" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="344.4" y1="930.1" x2="624.3" y2="930.1" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="321.0" y="693.0" width="364.4" height="489.2" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="697.4" y="697.0" width="187.2" height="249.6" fill="#030405" opacity="0.55"/>
+<rect x="690.4" y="688.0" width="187.2" height="249.6" fill="#332623"/>
+<rect x="690.4" y="688.0" width="187.2" height="249.6" fill="url(#floorFade)"/>
+<line x1="747.4" y1="800.3" x2="850.2" y2="800.3" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="721.0" y1="724.4" x2="834.3" y2="724.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="713.2" y1="726.5" x2="819.7" y2="726.5" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="723.4" y1="816.0" x2="851.1" y2="816.0" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="695.4" y="693.0" width="177.2" height="239.6" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="697.4" y="946.6" width="187.2" height="249.6" fill="#030405" opacity="0.55"/>
+<rect x="690.4" y="937.6" width="187.2" height="249.6" fill="#382822"/>
+<rect x="690.4" y="937.6" width="187.2" height="249.6" fill="#f0b064" opacity="0.17"/>
+<rect x="690.4" y="937.6" width="187.2" height="249.6" fill="url(#floorFade)"/>
+<line x1="703.1" y1="1050.4" x2="837.2" y2="1050.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="718.8" y1="968.4" x2="812.6" y2="968.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="710.3" y1="1032.6" x2="820.2" y2="1032.6" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="703.7" y1="971.5" x2="816.9" y2="971.5" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="695.4" y="942.6" width="177.2" height="239.6" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="884.6" y="697.0" width="208.0" height="499.2" fill="#030405" opacity="0.55"/>
+<rect x="877.6" y="688.0" width="208.0" height="499.2" fill="#202025"/>
+<rect x="877.6" y="688.0" width="208.0" height="499.2" fill="url(#floorFade)"/>
+<line x1="923.9" y1="796.4" x2="1021.5" y2="796.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="909.3" y1="760.3" x2="1001.1" y2="760.3" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="906.0" y1="984.8" x2="1023.5" y2="984.8" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="892.6" y1="900.3" x2="1056.7" y2="900.3" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="882.6" y="693.0" width="198.0" height="489.2" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<rect x="416.6" y="1196.2" width="187.2" height="124.8" fill="#030405" opacity="0.55"/>
+<rect x="409.6" y="1187.2" width="187.2" height="124.8" fill="#262224"/>
+<rect x="409.6" y="1187.2" width="187.2" height="124.8" fill="#f0b064" opacity="0.17"/>
+<rect x="409.6" y="1187.2" width="187.2" height="124.8" fill="url(#floorFade)"/>
+<line x1="448.3" y1="1241.3" x2="548.3" y2="1241.3" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="442.8" y1="1241.4" x2="532.2" y2="1241.4" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="443.2" y1="1254.2" x2="544.2" y2="1254.2" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<line x1="448.3" y1="1249.3" x2="558.0" y2="1249.3" stroke="#ecdfc8" stroke-opacity="0.045" stroke-width="1"/>
+<rect x="414.6" y="1192.2" width="177.2" height="114.8" fill="none" stroke="#000" stroke-opacity="0.22" stroke-width="1"/>
+<circle cx="503.2" cy="1023.5" r="194.7" fill="url(#fireGlow)"/>
+<path d="M466.4 1063.6 C462.8 1037.6, 476.5 1023.9, 481.1 987.2 C485.9 1016.3, 510.5 1031.5, 506.9 1063.6 Z" fill="#b84a24" opacity="0.86"/>
+<path d="M483.0 1063.6 C479.3 1033.1, 494.2 1016.9, 501.6 973.8 C504.4 1008.0, 527.1 1025.9, 523.4 1063.6 Z" fill="#b84a24" opacity="0.86"/>
+<path d="M499.5 1063.6 C495.9 1035.9, 509.5 1021.2, 514.1 982.2 C518.9 1013.1, 543.6 1029.4, 540.0 1063.6 Z" fill="#b84a24" opacity="0.86"/>
+<path d="M483.9 1063.6 C480.4 1036.3, 493.7 1021.9, 498.5 983.4 C502.8 1013.9, 526.0 1029.9, 522.5 1063.6 Z" fill="#dd7c3b" opacity="0.95"/>
+<path d="M490.8 1063.6 C488.5 1044.7, 498.8 1034.8, 506.0 1008.1 C505.8 1029.2, 517.9 1040.3, 515.6 1063.6 Z" fill="#f0b064" opacity="0.97"/>
+<path d="M496.3 1063.6 C495.1 1052.4, 499.9 1046.4, 501.8 1030.6 C503.2 1043.1, 511.3 1049.7, 510.1 1063.6 Z" fill="#ffe3a6" opacity="0.95"/>
+<circle cx="466.3" cy="1020.5" r="1.1" fill="#ffd897" opacity="0.56"/>
+<circle cx="527.0" cy="1011.2" r="1.9" fill="#dd7c3b" opacity="0.77"/>
+<circle cx="530.3" cy="1031.0" r="1.1" fill="#dd7c3b" opacity="0.65"/>
+<circle cx="514.0" cy="922.7" r="2.4" fill="#ffd897" opacity="0.86"/>
+<circle cx="539.9" cy="1007.8" r="1.9" fill="#dd7c3b" opacity="0.30"/>
+<circle cx="455.2" cy="976.9" r="1.5" fill="#f0b064" opacity="0.49"/>
+<circle cx="458.3" cy="1019.0" r="1.9" fill="#f0b064" opacity="0.25"/>
+<circle cx="551.4" cy="1001.7" r="2.4" fill="#dd7c3b" opacity="0.71"/>
+<circle cx="552.5" cy="900.8" r="2.4" fill="#f0b064" opacity="0.44"/>
+<circle cx="528.9" cy="1038.0" r="2.3" fill="#f0b064" opacity="0.24"/>
+<circle cx="532.1" cy="919.6" r="1.8" fill="#dd7c3b" opacity="0.78"/>
+<circle cx="528.4" cy="942.0" r="2.3" fill="#f0b064" opacity="0.29"/>
+<circle cx="553.0" cy="951.6" r="1.4" fill="#f0b064" opacity="0.25"/>
+<circle cx="526.1" cy="995.2" r="1.0" fill="#f0b064" opacity="0.79"/>
+<circle cx="452.0" cy="988.4" r="1.0" fill="#ffd897" opacity="0.50"/>
+<circle cx="557.4" cy="1023.2" r="2.2" fill="#dd7c3b" opacity="0.61"/>
+<circle cx="475.1" cy="1034.4" r="1.8" fill="#dd7c3b" opacity="0.28"/>
+<circle cx="465.1" cy="979.2" r="1.1" fill="#ffd897" opacity="0.24"/>
+<rect x="468.2" y="1056.6" width="70" height="8" rx="4" fill="#1a0f0a" transform="rotate(-4 503.2 1063.6)"/>
+<rect x="473.2" y="1060.6" width="66" height="7" rx="3.5" fill="#23140c" transform="rotate(5 503.2 1063.6)"/>
+<path d="M471.2 1055.6 H535.2" stroke="#f0b064" stroke-width="1.2" opacity="0.45"/>
+<line x1="316.0" y1="926.6" x2="316.0" y2="948.6" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="316.0" y1="926.6" x2="316.0" y2="948.6" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<line x1="492.2" y1="1187.2" x2="514.2" y2="1187.2" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="492.2" y1="1187.2" x2="514.2" y2="1187.2" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<line x1="690.4" y1="801.8" x2="690.4" y2="823.8" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="690.4" y1="801.8" x2="690.4" y2="823.8" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<line x1="690.4" y1="1051.4" x2="690.4" y2="1073.4" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="690.4" y1="1051.4" x2="690.4" y2="1073.4" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<line x1="773.0" y1="937.6" x2="795.0" y2="937.6" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="773.0" y1="937.6" x2="795.0" y2="937.6" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<line x1="877.6" y1="801.8" x2="877.6" y2="823.8" stroke="#0b0d10" stroke-width="5.5"/>
+<line x1="877.6" y1="801.8" x2="877.6" y2="823.8" stroke="#f0b064" stroke-width="1.8" opacity="0.8"/>
+<rect x="108.0" y="688.0" width="208.0" height="499.2" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<rect x="316.0" y="688.0" width="374.4" height="499.2" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<rect x="690.4" y="688.0" width="187.2" height="249.6" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<rect x="690.4" y="937.6" width="187.2" height="249.6" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<rect x="877.6" y="688.0" width="208.0" height="499.2" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<rect x="409.6" y="1187.2" width="187.2" height="124.8" fill="none" stroke="#ecdfc8" stroke-opacity="0.62" stroke-width="1.6"/>
+<text x="121.0" y="1155.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE LARDER</text>
+<text x="121.0" y="1173.2" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+8.0°C · damp 0.42</text>
+<text x="329.0" y="1155.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE HEARTH</text>
+<text x="329.0" y="1173.2" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+17.4°C · damp 0.17</text>
+<text x="703.4" y="905.6" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE SMOKEHOUSE</text>
+<text x="703.4" y="923.6" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+7.3°C · damp 0.32</text>
+<text x="703.4" y="1155.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE SCRIPTORIUM</text>
+<text x="703.4" y="1173.2" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+8.3°C · damp 0.30</text>
+<text x="890.6" y="1155.2" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE BYRE</text>
+<text x="890.6" y="1173.2" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+3.6°C · damp 0.47</text>
+<text x="422.6" y="1280.0" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#ecdfc8" opacity="0.95">THE THRESHOLD</text>
+<text x="422.6" y="1298.0" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#ecdfc8" opacity="0.72">+4.8°C · damp 0.57</text>
+<g fill="none" stroke="#ecdfc8" stroke-width="1.3" opacity="0.42" stroke-linecap="round"><path d="M939.3 1108.2 h18 M956.3 1107.2 l6 -5"/><path d="M942.3 1109.2 v10 M953.3 1109.2 v10 M960.3 1104.2 l3 -4 M960.3 1104.2 l-1 -5"/><path d="M939.3 1108.2 q-4 -5 -3 -8"/></g>
+<g fill="none" stroke="#ecdfc8" stroke-width="1.3" opacity="0.42" stroke-linecap="round"><path d="M997.6 1110.2 h18 M998.6 1109.2 l6 -5"/><path d="M1000.6 1111.2 v10 M1011.6 1111.2 v10 M994.6 1106.2 l3 -4 M994.6 1106.2 l-1 -5"/><path d="M997.6 1110.2 q-4 -5 -3 -8"/></g>
+<circle cx="437.2" cy="1106.2" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M431.8 1129.2 L433.8 1115.2 L437.2 1110.7 L440.6 1115.2 L442.6 1129.2 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="437.2" y="1142.2" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">M</text>
+<circle cx="481.2" cy="1106.2" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M475.8 1129.2 L477.8 1115.2 L481.2 1110.7 L484.6 1115.2 L486.6 1129.2 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="481.2" y="1142.2" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">O</text>
+<circle cx="525.2" cy="1106.2" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M519.8 1129.2 L521.8 1115.2 L525.2 1110.7 L528.6 1115.2 L530.6 1129.2 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="525.2" y="1142.2" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">A</text>
+<circle cx="569.2" cy="1106.2" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M563.8 1129.2 L565.8 1115.2 L569.2 1110.7 L572.6 1115.2 L574.6 1129.2 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="569.2" y="1142.2" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">T</text>
+<circle cx="456.5" cy="1231.0" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M451.1 1254.0 L453.1 1240.0 L456.5 1235.5 L459.9 1240.0 L461.9 1254.0 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="456.5" y="1267.0" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">I</text>
+<circle cx="498.2" cy="1231.0" r="3.4" fill="#ecdfc8" opacity="0.9"/>
+<path d="M492.8 1254.0 L494.8 1240.0 L498.2 1235.5 L501.6 1240.0 L503.6 1254.0 Z" fill="#ecdfc8" opacity="0.9"/>
+<text x="498.2" y="1267.0" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.58">S</text>
+<g fill="#ecdfc8" opacity="0.86"><rect x="531.9" y="1245.0" width="16" height="6.5" rx="3.2"/><circle cx="549.4" cy="1242.5" r="3.3"/><path d="M546.9 1240.0 l1 -4 l2.4 3.4 Z"/><path d="M531.9 1247.0 q-6 -5 -5 -11" fill="none" stroke="#ecdfc8" stroke-width="1.8" stroke-linecap="round"/></g><path d="M534.9 1251.0 v5 M543.9 1251.0 v5" stroke="#ecdfc8" stroke-width="1.5" opacity="0.86"/>
+<text x="539.9" y="1269.0" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="600" fill="#ecdfc8" opacity="0.5">N</text>
+<rect x="0" y="1334" width="1200" height="166" fill="#07090c"/>
+<rect x="0" y="1334" width="1200" height="34" fill="url(#bottomFade)"/>
+<line x1="64" y1="1348" x2="1136" y2="1348" stroke="#ecdfc8" stroke-opacity="0.2" stroke-width="1"/>
+<text x="64" y="1378" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3.2" fill="rgba(236,223,200,0.42)">STORES AT DAWN</text>
+<text x="64" y="1405" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="1.8" fill="rgba(236,223,200,0.72)">FUEL</text>
+<text x="220" y="1405" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ecdfc8">86.8</text>
+<rect x="64" y="1413" width="156" height="5" rx="2.5" fill="#ecdfc8" opacity="0.11"/>
+<rect x="64" y="1413" width="123.1" height="5" rx="2.5" fill="#f0b064" opacity="0.9"/>
+<text x="64" y="1432" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" fill="rgba(236,223,200,0.42)">wood &amp; kindling</text>
+<text x="254" y="1405" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="1.8" fill="rgba(236,223,200,0.72)">GRAIN</text>
+<text x="410" y="1405" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ecdfc8">66.9</text>
+<rect x="254" y="1413" width="156" height="5" rx="2.5" fill="#ecdfc8" opacity="0.11"/>
+<rect x="254" y="1413" width="130.5" height="5" rx="2.5" fill="#f0b064" opacity="0.9"/>
+<text x="254" y="1432" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" fill="rgba(236,223,200,0.42)">meal &amp; flour</text>
+<text x="444" y="1405" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="1.8" fill="rgba(236,223,200,0.72)">OIL</text>
+<text x="600" y="1405" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ecdfc8">35.2</text>
+<rect x="444" y="1413" width="156" height="5" rx="2.5" fill="#ecdfc8" opacity="0.11"/>
+<rect x="444" y="1413" width="122.0" height="5" rx="2.5" fill="#f0b064" opacity="0.9"/>
+<text x="444" y="1432" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" fill="rgba(236,223,200,0.42)">lamps</text>
+<text x="634" y="1405" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11.5" letter-spacing="1.8" fill="rgba(236,223,200,0.72)">SALT</text>
+<text x="790" y="1405" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ecdfc8">44.8</text>
+<rect x="634" y="1413" width="156" height="5" rx="2.5" fill="#ecdfc8" opacity="0.11"/>
+<rect x="634" y="1413" width="116.5" height="5" rx="2.5" fill="#c9b790" opacity="0.9"/>
+<text x="634" y="1432" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="9.5" fill="rgba(236,223,200,0.42)">salt &amp; keeping</text>
+<text x="858" y="1378" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3.2" fill="rgba(236,223,200,0.42)">OPEN AT DAWN</text>
+<text x="858" y="1401" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="rgba(236,223,200,0.72)">Nothing is waiting at the door.</text>
+<line x1="64" y1="1450" x2="1136" y2="1450" stroke="#ecdfc8" stroke-opacity="0.16" stroke-width="1"/>
+<text x="64" y="1474" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="10.5" letter-spacing="1.6" fill="rgba(236,223,200,0.42)">DRAWN FROM THE HOUSE'S OWN NUMBERS · NIGHT 002 · 24 DEC 2026 · 08:36</text>
+<text x="1136" y="1474" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="rgba(236,223,200,0.42)">plate 002 / plate press</text>
+<rect width="1200" height="1500" filter="url(#grain)" opacity="0.055"/>
+</svg>

@@ -1,0 +1,319 @@
+{
+  "night": 2,
+  "generated_at": "2026-12-24T08:36:48+10:30",
+  "weather": {
+    "kind": "overcast",
+    "label": "Low cloud",
+    "temp_c": -1.2,
+    "wind": 2.9,
+    "precip": 0.07,
+    "cloud": 0.86,
+    "line": "The cloud sat low and flat, like a lid set on the valley."
+  },
+  "weather_line": "The cloud sat low and flat, like a lid set on the valley.",
+  "headline": "Low cloud · -1.2°C",
+  "summary": "In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel.",
+  "resources": {
+    "fuel": 86.8,
+    "grain": 66.9,
+    "oil": 35.2,
+    "salt": 44.8
+  },
+  "rooms": {
+    "larder": {
+      "name": "The Larder",
+      "subtitle": "stores, salt, the ledger",
+      "temp_c": 8.0,
+      "damp": 0.42,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": []
+    },
+    "hearth": {
+      "name": "The Hearth",
+      "subtitle": "the great fire, the table, the stories",
+      "temp_c": 17.4,
+      "damp": 0.17,
+      "fire": true,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Maren",
+        "Orin",
+        "Ansel",
+        "Tamsin"
+      ]
+    },
+    "smokehouse": {
+      "name": "The Smokehouse",
+      "subtitle": "small fire, curing meat, Orin's chair",
+      "temp_c": 7.3,
+      "damp": 0.32,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": []
+    },
+    "scriptorium": {
+      "name": "The Scriptorium",
+      "subtitle": "maps, letters, the unfinished book",
+      "temp_c": 8.3,
+      "damp": 0.3,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": []
+    },
+    "byre": {
+      "name": "The Byre",
+      "subtitle": "two goats, dry straw, the goat bell",
+      "temp_c": 3.6,
+      "damp": 0.47,
+      "fire": false,
+      "smoke": false,
+      "lit": false,
+      "occupants": []
+    },
+    "threshold": {
+      "name": "The Threshold",
+      "subtitle": "porch, door, iron key, what waits outside",
+      "temp_c": 4.8,
+      "damp": 0.57,
+      "fire": false,
+      "smoke": false,
+      "lit": true,
+      "occupants": [
+        "Ivo",
+        "Sable",
+        "Nettle"
+      ]
+    }
+  },
+  "residents": {
+    "maren": {
+      "name": "Maren",
+      "role": "Keeper of the Hearth",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "tend_fire",
+      "deed": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in.",
+      "warmth": 87,
+      "satiety": 63,
+      "fatigue": 45,
+      "spirit": 73,
+      "outside": false
+    },
+    "ivo": {
+      "name": "Ivo",
+      "role": "Quartermaster",
+      "room": "threshold",
+      "room_name": "The Threshold",
+      "deed_kind": "bar_door",
+      "deed": "Ivo barred the door and tried the iron key twice, as was his habit.",
+      "warmth": 52,
+      "satiety": 61,
+      "fatigue": 46,
+      "spirit": 60,
+      "outside": false
+    },
+    "orin": {
+      "name": "Orin",
+      "role": "Smoker and storyteller",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "tell_story",
+      "deed": "Orin told the story of the door that only opened inward in the Hearth; even Nettle came to listen.",
+      "warmth": 81,
+      "satiety": 58,
+      "fatigue": 54,
+      "spirit": 70,
+      "outside": false
+    },
+    "sable": {
+      "name": "Sable",
+      "role": "Surveyor of the bounds",
+      "room": "threshold",
+      "room_name": "The Threshold",
+      "deed_kind": "walk_bounds",
+      "deed": "Sable walked the bounds under the low cloud and came back with mud to the knee.",
+      "warmth": 49,
+      "satiety": 60,
+      "fatigue": 49,
+      "spirit": 64,
+      "outside": true
+    },
+    "ansel": {
+      "name": "Ansel",
+      "role": "Scribe",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "read_aloud",
+      "deed": "Ansel read aloud in the Hearth from a book with no title page: “Count the rooms you have not entered and you will not sleep.”",
+      "warmth": 79,
+      "satiety": 59,
+      "fatigue": 32,
+      "spirit": 63,
+      "outside": false
+    },
+    "tamsin": {
+      "name": "Tamsin",
+      "role": "The foundling",
+      "room": "hearth",
+      "room_name": "The Hearth",
+      "deed_kind": "listen",
+      "deed": "Tamsin sat in the Hearth with her ear against the chimney breast. She heard the house settle, and was disappointed; she had hoped for more.",
+      "warmth": 81,
+      "satiety": 63,
+      "fatigue": 44,
+      "spirit": 76,
+      "outside": false
+    },
+    "nettle": {
+      "name": "Nettle",
+      "role": "Dog",
+      "room": "threshold",
+      "room_name": "The Threshold",
+      "deed_kind": "bark",
+      "deed": "Nettle barked once at the dark beyond the threshold, then put her head on her paws.",
+      "warmth": 52,
+      "satiety": 64,
+      "fatigue": 14,
+      "spirit": 72,
+      "outside": false
+    }
+  },
+  "deeds": [
+    {
+      "resident": "maren",
+      "name": "Maren",
+      "kind": "tend_fire",
+      "room": "hearth",
+      "text": "Maren stayed up with the fire, banking it low near dawn and coaxing it back when the cold leaned in."
+    },
+    {
+      "resident": "ivo",
+      "name": "Ivo",
+      "kind": "bar_door",
+      "room": "threshold",
+      "text": "Ivo barred the door and tried the iron key twice, as was his habit."
+    },
+    {
+      "resident": "orin",
+      "name": "Orin",
+      "kind": "tell_story",
+      "room": "hearth",
+      "text": "Orin told the story of the door that only opened inward in the Hearth; even Nettle came to listen."
+    },
+    {
+      "resident": "sable",
+      "name": "Sable",
+      "kind": "walk_bounds",
+      "room": "threshold",
+      "text": "Sable walked the bounds under the low cloud and came back with mud to the knee."
+    },
+    {
+      "resident": "ansel",
+      "name": "Ansel",
+      "kind": "read_aloud",
+      "room": "hearth",
+      "text": "Ansel read aloud in the Hearth from a book with no title page: “Count the rooms you have not entered and you will not sleep.”"
+    },
+    {
+      "resident": "tamsin",
+      "name": "Tamsin",
+      "kind": "listen",
+      "room": "hearth",
+      "text": "Tamsin sat in the Hearth with her ear against the chimney breast. She heard the house settle, and was disappointed; she had hoped for more."
+    },
+    {
+      "resident": "nettle",
+      "name": "Nettle",
+      "kind": "bark",
+      "room": "threshold",
+      "text": "Nettle barked once at the dark beyond the threshold, then put her head on her paws."
+    }
+  ],
+  "events": [
+    {
+      "kind": "story",
+      "text": "In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "The crows were quiet all evening, which Ivo said was either good or very bad."
+    },
+    {
+      "kind": "atmosphere",
+      "text": "The house creaked as it cooled, each room settling by a different clock."
+    }
+  ],
+  "open_threads": [],
+  "resolved_threads": [],
+  "objects": {
+    "iron_key": {
+      "name": "the iron key",
+      "location": "threshold",
+      "moved_night": 0
+    },
+    "brass_compass": {
+      "name": "the brass compass",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "ledger": {
+      "name": "the ledger",
+      "location": "larder",
+      "moved_night": 0
+    },
+    "salt_tin": {
+      "name": "the salt tin",
+      "location": "larder",
+      "moved_night": 0
+    },
+    "flint": {
+      "name": "the flint",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "unfinished_letter": {
+      "name": "the unfinished letter",
+      "location": "scriptorium",
+      "moved_night": 0
+    },
+    "wooden_comb": {
+      "name": "the wooden comb",
+      "location": "hearth",
+      "moved_night": 0
+    },
+    "goat_bell": {
+      "name": "the goat bell",
+      "location": "byre",
+      "moved_night": 0
+    },
+    "tin_cup": {
+      "name": "the dented tin cup",
+      "location": "smokehouse",
+      "moved_night": 1
+    },
+    "tar_pot": {
+      "name": "the tar pot",
+      "location": "larder",
+      "moved_night": 0
+    }
+  },
+  "numbers": {
+    "hearth_temp": 17.4,
+    "coldest_room": "byre",
+    "coldest_temp": 3.6,
+    "warmest_room": "hearth",
+    "warmest_temp": 17.4,
+    "mean_temp": 8.23,
+    "fire_level": 1.0,
+    "fuel_start": 91.3,
+    "fuel_gathered": 0.0,
+    "fuel_burn": 4.51,
+    "fuel_end": 86.8,
+    "open_threads": 0
+  }
+}

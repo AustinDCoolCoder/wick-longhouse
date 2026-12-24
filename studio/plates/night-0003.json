@@ -1,0 +1,17 @@
+{
+  "night": 3,
+  "title": "Plate 003 — Hard frost",
+  "weather": {
+    "kind": "frost",
+    "label": "Hard frost",
+    "temp_c": -8.6,
+    "wind": 0.1,
+    "precip": 0.0,
+    "cloud": 0.25,
+    "line": "Frost took the hinges of the doors and the margins of every window."
+  },
+  "summary": "At dawn, the salt tin was in the threshold. No one admitted moving it.",
+  "generated_at": "2026-12-24T14:07:48+10:30",
+  "file": "studio/plates/night-0003.svg",
+  "source": "engine/plate.py"
+}

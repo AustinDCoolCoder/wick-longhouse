@@ -1,0 +1,17 @@
+{
+  "night": 2,
+  "title": "Plate 002 — Low cloud",
+  "weather": {
+    "kind": "overcast",
+    "label": "Low cloud",
+    "temp_c": -1.2,
+    "wind": 2.9,
+    "precip": 0.07,
+    "cloud": 0.86,
+    "line": "The cloud sat low and flat, like a lid set on the valley."
+  },
+  "summary": "In the Hearth, Orin told the story of the door that only opened inward. Outside, the weather kept its own counsel.",
+  "generated_at": "2026-12-24T08:36:48+10:30",
+  "file": "studio/plates/night-0002.svg",
+  "source": "engine/plate.py"
+}
